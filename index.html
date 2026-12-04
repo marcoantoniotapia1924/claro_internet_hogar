@@ -1,0 +1,486 @@
+<!DOCTYPE html><html lang="es-PE"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Internet Hogar - Conecta tu casa</title>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "secondary-fixed-dim": "#ffb4a9",
+            "on-secondary": "#ffffff",
+            "primary": "#bc0008",
+            "on-tertiary-fixed-variant": "#005322",
+            "surface": "#fff8f7",
+            "surface-container-lowest": "#ffffff",
+            "surface-container-low": "#fff0ee",
+            "secondary-fixed": "#ffdad5",
+            "on-primary-container": "#fffbff",
+            "surface-tint": "#c00008",
+            "on-secondary-container": "#fffbff",
+            "secondary-container": "#e2261f",
+            "surface-container-high": "#ffe2dd",
+            "on-error": "#ffffff",
+            "inverse-primary": "#ffb4a9",
+            "background": "#fff8f7",
+            "on-error-container": "#93000a",
+            "surface-container-highest": "#ffdad5",
+            "inverse-surface": "#412b27",
+            "on-primary-fixed-variant": "#930005",
+            "tertiary-container": "#00873c",
+            "on-background": "#2a1614",
+            "tertiary-fixed": "#66ff8e",
+            "error": "#ba1a1a",
+            "error-container": "#ffdad6",
+            "tertiary-fixed-dim": "#3de273",
+            "on-tertiary-fixed": "#002109",
+            "on-primary-fixed": "#410001",
+            "primary-container": "#ea000d",
+            "primary-fixed": "#ffdad5",
+            "on-primary": "#ffffff",
+            "primary-fixed-dim": "#ffb4a9",
+            "tertiary": "#006b2e",
+            "on-secondary-fixed-variant": "#930005",
+            "secondary": "#bc0009",
+            "surface-container": "#ffe9e6",
+            "surface-dim": "#f7d2cc",
+            "outline-variant": "#eabcb5",
+            "surface-variant": "#ffdad5",
+            "on-surface": "#2a1614",
+            "inverse-on-surface": "#ffedea",
+            "on-surface-variant": "#5f3e3a",
+            "outline": "#946e68",
+            "on-secondary-fixed": "#410001",
+            "on-tertiary": "#ffffff",
+            "on-tertiary-container": "#f7fff3",
+            "surface-bright": "#fff8f7"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "space-xs": "0.25rem",
+            "space-sm": "0.5rem",
+            "space-2xl": "4rem",
+            "margin": "2rem",
+            "space-md": "1rem",
+            "space-xl": "2.5rem",
+            "gutter": "1.5rem",
+            "space-lg": "1.5rem"
+          },
+          "fontFamily": {
+            "headline-xl": ["Plus Jakarta Sans"],
+            "body-lg": ["Inter"],
+            "headline-lg": ["Plus Jakarta Sans"],
+            "label-sm": ["Inter"],
+            "body-sm": ["Inter"],
+            "body-md": ["Inter"],
+            "headline-md": ["Plus Jakarta Sans"],
+            "label-md": ["Inter"],
+            "headline-sm": ["Plus Jakarta Sans"]
+          },
+          "fontSize": {
+            "headline-xl": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+            "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+            "headline-lg": ["36px", { "lineHeight": "44px", "letterSpacing": "-0.01em", "fontWeight": "700" }],
+            "label-sm": ["12px", { "lineHeight": "16px", "fontWeight": "500" }],
+            "body-sm": ["14px", { "lineHeight": "20px", "fontWeight": "400" }],
+            "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+            "headline-md": ["28px", { "lineHeight": "36px", "fontWeight": "600" }],
+            "label-md": ["14px", { "lineHeight": "20px", "fontWeight": "500" }],
+            "headline-sm": ["22px", { "lineHeight": "28px", "fontWeight": "600" }]
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-surface text-on-surface font-body-md antialiased selection:bg-primary-container selection:text-on-primary-container">
+<!-- 1. ENCABEZADO -->
+<header class="sticky top-0 z-50 bg-surface dark:bg-inverse-surface shadow-sm transition-all duration-200">
+<!-- Top Bar Roja -->
+<div class="bg-[#F40B12] text-white py-2 px-4 text-center font-label-sm tracking-wide">
+      Contrata 100% online · Consulta la cobertura en tu zona
+    </div>
+<!-- Main Nav -->
+<div class="flex justify-between items-center w-full px-4 md:px-8 max-w-7xl mx-auto h-20">
+<div class="flex items-center gap-2">
+<span class="text-headline-sm font-headline-sm font-extrabold text-primary dark:text-inverse-primary tracking-tight">Internet Hogar</span>
+</div>
+<nav class="hidden md:flex items-center gap-8">
+<a class="text-on-surface-variant hover:text-primary transition-colors font-label-md" href="#planes">Planes</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-label-md" href="#beneficios">Beneficios</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-label-md" href="#requisitos">Requisitos</a>
+</nav>
+<div>
+<a class="bg-primary hover:bg-primary-container text-on-primary font-label-md px-6 py-3 rounded-full shadow-md transition-all active:scale-[0.98] inline-flex items-center gap-2" href="https://api.whatsapp.com/send?phone=51995384733&amp;text=Hola%20deseo%20información%20de%20INTERNET%20/%20INTERNET%20CON%20CABLE" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-sm">chat</span>
+          Quiero internet
+        </a>
+</div>
+</div>
+</header>
+<!-- 2. HERO & 3. FORMULARIO -->
+<section class="relative px-4 md:px-8 max-w-7xl mx-auto py-6 md:py-10">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+<!-- Hero Content -->
+<div class="lg:col-span-7 flex flex-col gap-6">
+<div class="inline-flex items-center gap-2 bg-surface-container-high px-4 py-2 rounded-full w-fit">
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: &quot;FILL&quot; 1;">wifi</span>
+<span class="text-label-md font-label-md font-semibold text-primary">Internet para todo tu hogar</span>
+</div>
+<h1 class="font-headline-xl text-headline-xl text-on-background">Lleva a tu hogar el mejor internet</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant">Navega, estudia, trabaja y disfruta en familia con el plan ideal para tu casa.</p>
+<div class="mt-4 rounded-xl overflow-hidden shadow-xl border border-outline-variant relative group">
+<img class="w-full h-[380px] object-cover transition-transform duration-500 group-hover:scale-105" data-alt="Una familia peruana sonriente y feliz reunida en una moderna sala de estar luminosa, disfrutando de múltiples dispositivos conectados a internet de alta velocidad. Una madre trabaja en una laptop, el padre sonríe usando su teléfono inteligente, y los niños interactúan con una tableta y una consola, bajo una iluminación cálida y acogedora con estilo corporativo moderno en tonos blancos y acentos rojos." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDd2jBJ3tMGSiLV4MM4Yby7nT5E9L8Y2FZPaSqsF0khfa6sWx-fhK-69_xCGydX-3e1dRwNJB3Ll3AGzmdF_S6_IvvZfU0HP01DMch1mn79Iddkkfbdtdk7sWy6l4b_9FKQ4WLOFIfAKj0J5ObDWJ072zZLYNrGkblpUNoXiIaH-hEkxx9-18b1bUP73duV8NDjERZunMLBkm7geUSTvrH0m7Stc-LAXbEygulyb1sU">
+</div>
+</div>
+<!-- Formulario Tarjeta Destacada -->
+<div class="lg:col-span-5">
+<div class="bg-surface-container-lowest p-8 rounded-xl shadow-xl border border-outline-variant relative">
+<div class="mb-6">
+<h3 class="font-headline-md text-headline-md text-on-surface mb-2">Solicita tu internet online</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Déjanos tus datos y un asesor te contactará.</p>
+</div>
+<form class="flex flex-col gap-4" id="leadForm" onsubmit="handleFormSubmit(event)">
+<div>
+<label class="block font-label-sm text-on-surface mb-1">Nombre completo</label>
+<input class="w-full bg-surface-container-low border border-outline-variant rounded-lg px-4 py-3 text-on-surface focus:outline-none focus:border-primary transition-colors" id="formName" placeholder="Ej. Juan Pérez" required="" type="text">
+</div>
+<div>
+<label class="block font-label-sm text-on-surface mb-1">Número de celular</label>
+<input class="w-full bg-surface-container-low border border-outline-variant rounded-lg px-4 py-3 text-on-surface focus:outline-none focus:border-primary transition-colors" id="formPhone" placeholder="Ej. 999 999 999" required="" type="tel">
+</div>
+<div>
+<label class="block font-label-sm text-on-surface mb-1">Distrito</label>
+<input class="w-full bg-surface-container-low border border-outline-variant rounded-lg px-4 py-3 text-on-surface focus:outline-none focus:border-primary transition-colors" id="formDistrict" placeholder="Ej. Miraflores, Lima" required="" type="text">
+</div>
+<div>
+<label class="block font-label-sm text-on-surface mb-1">¿Qué servicio buscas?</label>
+<select class="w-full bg-surface-container-low border border-outline-variant rounded-lg px-4 py-3 text-on-surface focus:outline-none focus:border-primary transition-colors" id="formService">
+<option>Solo Internet</option>
+<option>Internet + TV</option>
+</select>
+</div>
+<div class="flex items-start gap-2 pt-2">
+<input class="mt-1 rounded border-outline text-primary focus:ring-primary" id="privacy" required="" type="checkbox">
+<label class="font-label-sm text-on-surface-variant" for="privacy">Acepto que mis datos se envíen por WhatsApp a un asesor para que me contacte.</label>
+</div>
+<button class="mt-2 bg-primary hover:bg-primary-container text-on-primary font-label-md font-semibold py-4 rounded-lg shadow-md transition-all active:scale-[0.98] text-center" type="submit">
+              Quiero que me contacten
+            </button>
+</form>
+<!-- Success Message Hidden by default -->
+<div class="hidden absolute inset-0 bg-surface-container-lowest p-8 flex flex-col items-center justify-center text-center rounded-xl z-10" id="formSuccess">
+<div class="w-16 h-16 bg-tertiary-container text-on-tertiary-container rounded-full flex items-center justify-center mb-4">
+<span class="material-symbols-outlined text-3xl">check</span>
+</div>
+<h4 class="font-headline-md text-headline-md text-on-surface mb-2">¡Recibimos tu información!</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">Te llamaremos para validar la cobertura.</p>
+<button class="mt-6 bg-surface-container-high text-primary font-label-md px-6 py-2 rounded-lg" onclick="resetForm()">Enviar otra solicitud</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 4. BENEFICIOS DESTACADOS -->
+<section class="bg-surface-container-low px-4 md:px-8 py-8" id="beneficios">
+<div class="max-w-7xl mx-auto">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<div class="bg-surface p-8 rounded-xl border border-outline-variant shadow-sm hover:shadow-md transition-shadow">
+<div class="w-12 h-12 bg-primary-fixed rounded-lg flex items-center justify-center text-primary mb-6">
+<span class="material-symbols-outlined text-2xl" style="font-variation-settings: &quot;FILL&quot; 1;">family_restroom</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-2">Conexión para tu familia</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Estabilidad garantizada para que todos se conecten al mismo tiempo sin interrupciones.</p>
+</div>
+<div class="bg-surface p-8 rounded-xl border border-outline-variant shadow-sm hover:shadow-md transition-shadow">
+<div class="w-12 h-12 bg-primary-fixed rounded-lg flex items-center justify-center text-primary mb-6">
+<span class="material-symbols-outlined text-2xl" style="font-variation-settings: &quot;FILL&quot; 1;">home_repair_service</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-2">Instalación a domicilio</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Técnicos especializados configurarán tu red Wi-Fi en casa de manera rápida y segura.</p>
+</div>
+<div class="bg-surface p-8 rounded-xl border border-outline-variant shadow-sm hover:shadow-md transition-shadow">
+<div class="w-12 h-12 bg-primary-fixed rounded-lg flex items-center justify-center text-primary mb-6">
+<span class="material-symbols-outlined text-2xl" style="font-variation-settings: &quot;FILL&quot; 1;">verified</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-2">Contratación online</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Sin colas ni trámites complejos. Solicita tu plan en minutos desde cualquier dispositivo.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- 5. ENCABEZADO DE PLANES & 6. TARJETAS DE PLANES -->
+<section class="px-4 md:px-8 max-w-7xl mx-auto py-12" id="planes">
+<div class="text-center max-w-2xl mx-auto mb-16">
+<h2 class="font-headline-lg text-headline-lg text-on-background mb-4">Elige tu plan Internet Hogar</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant">Opciones según el uso de tu hogar.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+<!-- Plan 1 -->
+<div class="bg-surface-container-lowest rounded-xl p-6 border border-outline-variant flex flex-col justify-between shadow-sm hover:shadow-lg transition-all">
+<div>
+<div class="text-label-sm font-label-sm text-on-surface-variant uppercase tracking-wider mb-2">INTERNET FIBRA ÓPTICA</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-4">HOGAR BÁSICO</h3>
+<div class="text-4xl font-extrabold text-primary mb-1">400 Mbps</div>
+<div class="text-body-sm text-on-surface-variant mb-6">S/ 64 al mes x 6 meses</div>
+<hr class="border-outline-variant mb-6">
+<ul class="flex flex-col gap-3 mb-8"><li class="flex items-center gap-2 font-body-sm text-on-surface">
+<span class="material-symbols-outlined text-primary text-sm">check_circle</span> Navegación fluida
+            </li>
+<li class="flex items-center gap-2 font-body-sm text-on-surface">
+<span class="material-symbols-outlined text-primary text-sm">check_circle</span> Instalación gratis
+            </li>
+
+<li class="flex items-center gap-2 font-body-sm text-on-surface">
+<span class="material-symbols-outlined text-primary text-sm">check_circle</span> Incluye 30 Canales en vivo
+            </li></ul>
+</div>
+<a class="w-full bg-surface-container-high hover:bg-primary hover:text-on-primary text-primary font-label-md py-3 rounded-lg text-center transition-colors" href="https://api.whatsapp.com/send?phone=51995384733&amp;text=Hola%20deseo%20información%20de%20INTERNET%20/%20INTERNET%20CON%20CABLE" rel="noopener noreferrer" target="_blank">
+          Lo quiero
+        </a>
+</div>
+<!-- Plan 2 -->
+<div class="bg-surface-container-lowest rounded-xl p-6 border border-outline-variant flex flex-col justify-between shadow-sm hover:shadow-lg transition-all">
+<div><div>
+<div class="text-label-sm font-label-sm text-on-surface-variant uppercase tracking-wider mb-2">INTERNET FIBRA ÓPTICA</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-4">HOGAR PLUS</h3>
+<div class="text-4xl font-extrabold text-primary mb-1">600 Mbps</div>
+<div class="text-body-sm text-on-surface-variant mb-6">S/ 69 al mes x 6 meses</div>
+<hr class="border-outline-variant mb-6">
+<ul class="flex flex-col gap-3 mb-8"><li class="flex items-center gap-2 font-body-sm text-on-surface">
+<span class="material-symbols-outlined text-primary text-sm">check_circle</span> Te damos 1000 Mbps
+            </li>
+<li class="flex items-center gap-2 font-body-sm text-on-surface">
+<span class="material-symbols-outlined text-primary text-sm">check_circle</span> Instalación gratis
+            </li>
+
+<li class="flex items-center gap-2 font-body-sm text-on-surface">
+<span class="material-symbols-outlined text-primary text-sm">check_circle</span> Incluye 30 Canales en vivo
+            </li></ul>
+</div></div>
+<a class="w-full bg-surface-container-high hover:bg-primary hover:text-on-primary text-primary font-label-md py-3 rounded-lg text-center transition-colors" href="https://api.whatsapp.com/send?phone=51995384733&amp;text=Hola%20deseo%20informaci%C3%B3n%20de%20INTERNET%20/%20INTERNET%20CON%20CABLE" rel="noopener noreferrer" target="_blank">
+          Lo quiero
+        </a>
+</div>
+<!-- Plan 3 - Destacado -->
+<div class="bg-surface-container-lowest rounded-xl p-6 border-2 border-primary flex flex-col justify-between shadow-xl relative">
+<div class="absolute -top-3 left-1/2 -translate-x-1/2 bg-primary text-on-primary px-3 py-1 rounded-full font-label-sm uppercase tracking-wider">
+          Recomendado
+        </div>
+<div>
+<div class="text-label-sm font-label-sm text-primary uppercase tracking-wider mb-2">INTERNET + CABLE</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-4">HOGAR PRO</h3>
+<div class="text-4xl font-extrabold text-primary mb-1">400 Mbps</div>
+<div class="text-body-sm text-on-surface-variant mb-6">S/ 89 al mes x 6 meses</div>
+<hr class="border-outline-variant mb-6">
+<ul class="flex flex-col gap-3 mb-8"><li class="flex items-center gap-2 font-body-sm text-on-surface"><span class="material-symbols-outlined text-primary text-sm">check_circle</span> Navegación fluida</li><li class="flex items-center gap-2 font-body-sm text-on-surface"><span class="material-symbols-outlined text-primary text-sm">check_circle</span> Instalación gratis</li><li class="flex items-center gap-2 font-body-sm text-on-surface"><span class="material-symbols-outlined text-primary text-sm">check_circle</span> Incluye LIGA 1 MAX</li></ul>
+</div>
+<a class="w-full bg-primary hover:bg-primary-container text-on-primary font-label-md py-3 rounded-lg text-center transition-colors shadow-md" href="https://api.whatsapp.com/send?phone=51995384733&amp;text=Hola%20deseo%20información%20de%20INTERNET%20/%20INTERNET%20CON%20CABLE" rel="noopener noreferrer" target="_blank">
+          Lo quiero
+        </a>
+</div>
+<!-- Plan 4 -->
+<div class="bg-surface-container-lowest rounded-xl p-6 border border-outline-variant flex flex-col justify-between shadow-sm hover:shadow-lg transition-all"><div>
+<div class="text-label-sm font-label-sm text-on-surface-variant uppercase tracking-wider mb-2">INTERNET + CABLE</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-4">HOGAR MÁXIMO</h3>
+<div class="text-4xl font-extrabold text-primary mb-1">600 Mbps</div>
+<div class="text-body-sm text-on-surface-variant mb-6">S/ 109 al mes x 6 meses</div>
+<hr class="border-outline-variant mb-6">
+<ul class="flex flex-col gap-3 mb-8">
+<li class="flex items-center gap-2 font-body-sm text-on-surface">
+<span class="material-symbols-outlined text-primary text-sm">check_circle</span> Te damos 1000 Mbps
+            </li>
+<li class="flex items-center gap-2 font-body-sm text-on-surface">
+<span class="material-symbols-outlined text-primary text-sm">check_circle</span> Instalación gratis
+            </li>
+
+<li class="flex items-center gap-2 font-body-sm text-on-surface">
+<span class="material-symbols-outlined text-primary text-sm">check_circle</span> Incluye LIGA 1 MAX
+            </li>
+</ul>
+</div>
+<a class="w-full bg-surface-container-high hover:bg-primary hover:text-on-primary text-primary font-label-md py-3 rounded-lg text-center transition-colors" href="https://api.whatsapp.com/send?phone=51995384733&amp;text=Hola%20deseo%20información%20de%20INTERNET%20/%20INTERNET%20CON%20CABLE" rel="noopener noreferrer" target="_blank">
+          Lo quiero
+        </a></div>
+</div>
+<div class="mt-8 text-center">
+<p class="font-body-sm text-body-sm text-on-surface-variant">Sujeto a cobertura, evaluación crediticia y condiciones.</p>
+</div>
+</section>
+<!-- 7. PASOS -->
+<section class="bg-surface-container-low px-4 md:px-8 py-8">
+<div class="max-w-7xl mx-auto text-center">
+<h2 class="font-headline-lg text-headline-lg text-on-background mb-12">Tener internet es fácil y rápido</h2>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<div class="bg-surface p-8 rounded-xl border border-outline-variant relative flex flex-col items-center">
+<div class="w-12 h-12 bg-primary text-on-primary rounded-full flex items-center justify-center font-bold text-lg mb-6 shadow-md">1</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-2">Completa el formulario o escríbenos</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Déjanos tus datos de contacto o comunícate directamente por WhatsApp.</p>
+</div>
+<div class="bg-surface p-8 rounded-xl border border-outline-variant relative flex flex-col items-center">
+<div class="w-12 h-12 bg-primary text-on-primary rounded-full flex items-center justify-center font-bold text-lg mb-6 shadow-md">2</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-2">Un asesor valida la cobertura</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Verificamos la factibilidad técnica en tu dirección de manera inmediata.</p>
+</div>
+<div class="bg-surface p-8 rounded-xl border border-outline-variant relative flex flex-col items-center">
+<div class="w-12 h-12 bg-primary text-on-primary rounded-full flex items-center justify-center font-bold text-lg mb-6 shadow-md">3</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-2">Un técnico instala el servicio</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Acordamos una fecha y dejamos tu red Wi-Fi lista para navegar.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- 8. REQUISITOS -->
+<section class="px-4 md:px-8 max-w-7xl mx-auto py-12" id="requisitos">
+<div class="bg-surface-container-lowest p-8 md:p-12 rounded-xl border border-outline-variant shadow-sm">
+<div class="max-w-3xl mx-auto text-center mb-12">
+<h2 class="font-headline-lg text-headline-lg text-on-background mb-4">Antes de contratar, ten en cuenta</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant">Requisitos indispensables para la activación de tu servicio.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mb-12">
+<div class="flex items-center gap-3 bg-surface-container-low p-4 rounded-lg">
+<span class="material-symbols-outlined text-primary">check_circle</span>
+<span class="font-body-md text-on-surface">Ser mayor de edad</span>
+</div>
+<div class="flex items-center gap-3 bg-surface-container-low p-4 rounded-lg">
+<span class="material-symbols-outlined text-primary">check_circle</span>
+<span class="font-body-md text-on-surface">DNI vigente</span>
+</div>
+<div class="flex items-center gap-3 bg-surface-container-low p-4 rounded-lg">
+<span class="material-symbols-outlined text-primary">check_circle</span>
+<span class="font-body-md text-on-surface">Cobertura en zona</span>
+</div>
+<div class="flex items-center gap-3 bg-surface-container-low p-4 rounded-lg">
+<span class="material-symbols-outlined text-primary">check_circle</span>
+<span class="font-body-md text-on-surface">Dirección exacta</span>
+</div>
+<div class="flex items-center gap-3 bg-surface-container-low p-4 rounded-lg">
+<span class="material-symbols-outlined text-primary">check_circle</span>
+<span class="font-body-md text-on-surface">Adulto en casa para instalación</span>
+</div>
+<div class="flex items-center gap-3 bg-surface-container-low p-4 rounded-lg">
+<span class="material-symbols-outlined text-primary">check_circle</span>
+<span class="font-body-md text-on-surface">Evaluación crediticia favorable</span>
+</div>
+</div>
+<div class="text-center">
+<a class="bg-primary hover:bg-primary-container text-on-primary font-label-md px-8 py-4 rounded-full shadow-md inline-flex items-center gap-2 transition-all" href="https://api.whatsapp.com/send?phone=51995384733&amp;text=Hola%20deseo%20información%20de%20INTERNET%20/%20INTERNET%20CON%20CABLE">
+<span class="material-symbols-outlined">edit_note</span>
+          Solicitar mi internet
+        </a>
+</div>
+</div>
+</section>
+<!-- 9. MÁS BENEFICIOS -->
+<section class="bg-surface-container-low px-4 md:px-8 py-8">
+<div class="max-w-7xl mx-auto">
+<div class="text-center max-w-2xl mx-auto mb-16">
+<h2 class="font-headline-lg text-headline-lg text-on-background mb-4">Todo lo que necesitas en casa</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant">Diseñado para cubrir las exigencias digitales de hoy.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+<div class="bg-surface p-6 rounded-xl border border-outline-variant shadow-sm">
+<div class="w-12 h-12 bg-primary-fixed rounded-lg flex items-center justify-center text-primary mb-4">
+<span class="material-symbols-outlined" style="font-variation-settings: &quot;FILL&quot; 1;">router</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-2">Wifi para varios dispositivos</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Conecta smartphones, laptops, Smart TVs y consolas sin perder velocidad ni estabilidad.</p>
+</div>
+<div class="bg-surface p-6 rounded-xl border border-outline-variant shadow-sm">
+<div class="w-12 h-12 bg-primary-fixed rounded-lg flex items-center justify-center text-primary mb-4">
+<span class="material-symbols-outlined" style="font-variation-settings: &quot;FILL&quot; 1;">movie</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-2">Streaming</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Disfruta de tus series y películas favoritas en plataformas de streaming con calidad 4K y sin pausas.</p>
+</div>
+<div class="bg-surface p-6 rounded-xl border border-outline-variant shadow-sm">
+<div class="w-12 h-12 bg-primary-fixed rounded-lg flex items-center justify-center text-primary mb-4">
+<span class="material-symbols-outlined" style="font-variation-settings: &quot;FILL&quot; 1;">laptop_mac</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-2">Teletrabajo</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Realiza videoconferencias fluidas, comparte archivos pesados y trabaja con total tranquilidad desde casa.</p>
+</div>
+<div class="bg-surface p-6 rounded-xl border border-outline-variant shadow-sm">
+<div class="w-12 h-12 bg-primary-fixed rounded-lg flex items-center justify-center text-primary mb-4">
+<span class="material-symbols-outlined" style="font-variation-settings: &quot;FILL&quot; 1;">school</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-2">Clases virtuales</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Garantiza que los estudiantes del hogar asistan a sus clases online con excelente recepción de audio y video.</p>
+</div>
+<div class="bg-surface p-6 rounded-xl border border-outline-variant shadow-sm">
+<div class="w-12 h-12 bg-primary-fixed rounded-lg flex items-center justify-center text-primary mb-4">
+<span class="material-symbols-outlined" style="font-variation-settings: &quot;FILL&quot; 1;">sports_esports</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-2">Juegos en línea</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Baja latencia y alta velocidad de respuesta para una experiencia de juego competitiva óptima.</p>
+</div>
+<div class="bg-surface p-6 rounded-xl border border-outline-variant shadow-sm">
+<div class="w-12 h-12 bg-primary-fixed rounded-lg flex items-center justify-center text-primary mb-4">
+<span class="material-symbols-outlined" style="font-variation-settings: &quot;FILL&quot; 1;">support_agent</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-2">Atención y soporte</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Canales de ayuda disponibles para resolver cualquier duda o inconveniente técnico de forma oportuna.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- 10. REDES SOCIALES -->
+
+<!-- 11. CIERRE Y PIE DE PÁGINA -->
+<section class="bg-primary text-on-primary py-8 px-4 md:px-8 text-center">
+<div class="max-w-4xl mx-auto">
+<h2 class="font-headline-lg text-headline-lg mb-4">Conecta tu hogar hoy</h2>
+<p class="font-body-lg mb-8 opacity-90">Descubre los mejores beneficios y planes diseñados para ti.</p>
+<div class="flex flex-col sm:flex-row justify-center items-center gap-4">
+<a class="bg-surface text-primary hover:bg-surface-container font-label-md px-8 py-4 rounded-full shadow-lg transition-all font-bold" href="https://api.whatsapp.com/send?phone=51995384733&amp;text=Hola%20deseo%20información%20de%20INTERNET%20/%20INTERNET%20CON%20CABLE" rel="noopener noreferrer" target="_blank">
+          Quiero internet
+        </a>
+<a class="text-on-primary hover:underline font-label-md px-6 py-4" href="https://api.whatsapp.com/send?phone=51995384733&amp;text=Hola%20deseo%20información%20de%20INTERNET%20/%20INTERNET%20CON%20CABLE" rel="noopener noreferrer" target="_blank">
+          ¿Dudas? Chatea con un asesor
+        </a>
+</div>
+</div>
+</section>
+<!-- FOOTER -->
+<footer class="bg-neutral-900 text-white text-center text-sm px-4 py-8 pb-24"><p class="font-bold text-base mb-2">Internet Hogar</p><p>Al enviar el formulario, tus datos se comparten por WhatsApp con un asesor al 995 384 733, para contactarte sobre el servicio.</p></footer>
+<!-- EXTRAS: Botón flotante de WhatsApp animado -->
+<a aria-label="WhatsApp" class="fixed bottom-6 right-6 z-50 bg-[#25D366] hover:bg-[#20ba5a] text-white p-4 rounded-full shadow-2xl flex items-center justify-center transition-transform hover:scale-110 animate-bounce" href="https://api.whatsapp.com/send?phone=51995384733&amp;text=Hola%20deseo%20informaci%C3%B3n%20de%20INTERNET%20/%20INTERNET%20CON%20CABLE" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-3xl">chat</span>
+</a>
+<!-- Script para interactividad del formulario -->
+<script>
+    function handleFormSubmit(event) {
+      event.preventDefault();
+      const name = document.getElementById('formName').value;
+      const phone = document.getElementById('formPhone').value;
+      const district = document.getElementById('formDistrict').value;
+      const service = document.getElementById('formService').value;
+
+      const message = encodeURIComponent(`Hola, deseo contratar Internet Hogar.\n\n*Nombre:* ${name}\n*Celular:* ${phone}\n*Distrito:* ${district}\n*Servicio:* ${service}`);
+      const whatsappUrl = `https://api.whatsapp.com/send?phone=51995384733&text=${message}`;
+
+      window.open(whatsappUrl, '_blank');
+
+      const successDiv = document.getElementById('formSuccess');
+      successDiv.classList.remove('hidden');
+    }
+
+    function resetForm() {
+      const successDiv = document.getElementById('formSuccess');
+      successDiv.classList.add('hidden');
+      document.getElementById('leadForm').reset();
+    }
+  </script>
+
+
+</body></html>
